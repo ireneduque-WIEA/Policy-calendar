@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:0af13c10cc421766b069@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Legislative Train – Last update: WFD revision
@@ -24,7 +24,7 @@ URL:https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-q
 END:VEVENT
 BEGIN:VEVENT
 UID:6726f014972c02a1835a@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
 SUMMARY:Legislative Train – Last update: Water Resilience Strategy
@@ -38,8 +38,29 @@ URL:https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-q
  ce-strategy
 END:VEVENT
 BEGIN:VEVENT
+UID:1cbc9854e95579871f8a@policy-calendar
+DTSTAMP:20261201T062737Z
+DTSTART;VALUE=DATE:20261029
+DTEND;VALUE=DATE:20261030
+SUMMARY:[related] EP event: Other events - DEVE delegation to Bolivia on 27
+ -29 October 2026 - 27-10-2026 - Development
+DESCRIPTION:A delegation of 3 Members\, led by MEP Reinhold LOPATKA (EPP)\,
+  traveled to Bolivia from 27 to 29 October. The purpose of the mission was
+  to review the EU development portfolio in Bolivia\, particularly in the c
+ ontext of the current programming period. The mission particularly focused
+  on: - human development issues. Bolivia\, a lower-middle-income country\,
+  continues to face high levels of economic and social inequality\, especia
+ lly in rural and indigenous areas. These levels of inequality are among th
+ e highest in Latin America and represent major obstacles to the country's 
+ development\; - climate ac\n\nhttps://www.europarl.europa.eu/thinktank/en/
+ events/details/deve-delegation-to-bolivia-on-27-29-octo/20261014MIS04296
+TRANSP:TRANSPARENT
+URL:https://www.europarl.europa.eu/thinktank/en/events/details/deve-delegat
+ ion-to-bolivia-on-27-29-octo/20261014MIS04296
+END:VEVENT
+BEGIN:VEVENT
 UID:32b90e8011840d215606@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Legislative Train – Last update: Omnibus VIII
@@ -54,7 +75,7 @@ URL:https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-q
 END:VEVENT
 BEGIN:VEVENT
 UID:ff6e679397e02d48f4d8@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261127
 SUMMARY:[Omnibus VIII] EP plenary session (Strasbourg)
@@ -66,7 +87,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:19bcedd9e181d105e373@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:ELECTION: Spain – snap general election
@@ -77,8 +98,31 @@ TRANSP:TRANSPARENT
 URL:https://odihr.osce.org/odihr/elections
 END:VEVENT
 BEGIN:VEVENT
-UID:feca1bb2339caf7aad83@policy-calendar
-DTSTAMP:20261130T052221Z
+UID:b2322f36b8dce524f501@policy-calendar
+DTSTAMP:20261201T062737Z
+DTSTART;VALUE=DATE:20261130
+DTEND;VALUE=DATE:20261201
+SUMMARY:[Water Resilience\, Water Initiative] EP event: Workshops - New Kno
+ wledge and Innovation Community in the field of water\, marine and maritim
+ e sectors-EIT Water - 09-12-2026 - Scientific foresight
+DESCRIPTION:Europe faces growing water stress\, droughts\, floods and degra
+ dation of aquatic ecosystems\, made worse by regional disparities and clim
+ ate change. Research too often fails to become practical solutions and ski
+ lled jobs\, because efforts are fragmented across regions and sectors. The
+  launch of EIT Water\, the new Knowledge and Innovation Community (KIC) on
+  water\, marine and maritime sectors\, together with the EU Water Resilien
+ ce Strategy\, offers an opportunity to bring innovation\, education and en
+ trepreneurship together and speed up Europe’s transition to water and bl
+ ue resilience. This STOA event\n\nhttps://www.europarl.europa.eu/thinktank
+ /en/events/details/new-knowledge-and-innovation-community-i/20261110WKS073
+ 21
+TRANSP:TRANSPARENT
+URL:https://www.europarl.europa.eu/thinktank/en/events/details/new-knowledg
+ e-and-innovation-community-i/20261110WKS07321
+END:VEVENT
+BEGIN:VEVENT
+UID:0dfefc1475ad632f8a56@policy-calendar
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:[related] ENVI committee
@@ -97,30 +141,32 @@ DESCRIPTION:On the agenda:\n- Amending Directives 2008/98/EC\, 2010/75/EU\,
   for a Directive of the European Parliament and of the Council amending Di
  rectives 2008/98/EC\, 2010/75/EU\, (EU) 2015/2193 and (EU) 2024/1785 of th
  e European Parliament and of the Council as regards simplification of some
-  requirements and reduction of administrative bu\n- Adopted opinion - PE78
- 7.938 - Proposal for a Directive of the European Parliament and of the Cou
- ncil amending Directives 2008/98/EC\, 2010/75/EU\, (EU) 2015/2193 and (EU)
-  2024/1785 of the European Parliament and of the Council as regards simpli
- fication of some requirements and reduction of administrat\n- Adopted opin
- ion - PE787.849 - Proposal for a Directive of the European Parliament and 
- of the Council amending Directives 2008/98/EC\, 2010/75/EU\, (EU) 2015/219
- 3 and (EU) 2024/1785 of the European Parliament and of the Council as rega
- rds simplification of some requirements and reduction of administrat\n- CO
- M - COM(2025)0986 - Proposal for a Directive of the European Parliament an
- d of the Council amending Directives 2008/98/EC\, 2010/75/EU\, (EU) 2015/2
- 193 and (EU) 2024/1785 of the European Parliament and of the Council as re
- gards simplification of some requirements and reduction of administrative 
- burd\n- Amending Regulation (EU) 2023/1542 and Regulation (EU) 2024/1244 a
- s regards simplification of some requirements and reduction of administrat
- ive burden\n\nhttps://emeeting.europarl.europa.eu/emeeting/committee/en/ag
- enda/202611/ENVI
+  requirements and reduction of administrative bu\n- Miscellaneous - ENVI_o
+ mnibus_Directive_VL_final - Voting list on the draft report on Amending Di
+ rectives 2008/98/EC\, 2010/75/EU\, (EU) 2015/2193 and (EU) 2024/1785 of th
+ e European Parliament and of the Council as regards simplification of some
+  requirements and reduction of administrative burden\n- Miscellaneous - CA
+ _23_alternative_proposal_2025-0394-COD_Directive - Compromise amendment 23
+ a - Amending Directives 2008/98/EC\, 2010/75/EU\, (EU) 2015/2193 and (EU) 
+ 2024/1785 of the European Parliament and of the Council as regards simplif
+ ication of some requirements and reduction of administrative b\n- Miscella
+ neous - CAs_proposal_2025-0394-COD_Directive - Compromise amendments 8-24 
+ - Amending Directives 2008/98/EC\, 2010/75/EU\, (EU) 2015/2193 and (EU) 20
+ 24/1785 of the European Parliament and of the Council as regards simplific
+ ation of some requirements and reduction of administrative burden\n- Adopt
+ ed opinion - PE787.938 - Proposal for a Directive of the European Parliame
+ nt and of the Council amending Directives 2008/98/EC\, 2010/75/EU\, (EU) 2
+ 015/2193 and (EU) 2024/1785 of the European Parliament and of the Council 
+ as regards simplification of some requirements and reduction of administra
+ t\n\nhttps://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/2026
+ 12/ENVI
 TRANSP:TRANSPARENT
-URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/202611
+URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/202612
  /ENVI
 END:VEVENT
 BEGIN:VEVENT
 UID:071de4fc36df2d3ee335@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Environment Council
@@ -131,7 +177,7 @@ URL:https://www.consilium.europa.eu/en/meetings/env/2026/12/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2bcd0fe65655d4128c8d@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261218
 SUMMARY:EP plenary session (Strasbourg)
@@ -142,7 +188,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:0aac62d60b230a4b7708@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270122
 SUMMARY:EP plenary session (Strasbourg)
@@ -153,7 +199,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:86221eff7856b35bf904@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270219
 SUMMARY:EP plenary session (Strasbourg)
@@ -164,7 +210,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:1ca263fb9d47e72316cc@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:ELECTION: Estonia – parliamentary (Riigikogu)
@@ -174,7 +220,7 @@ URL:https://odihr.osce.org/odihr/elections
 END:VEVENT
 BEGIN:VEVENT
 UID:fdcc072c72e10cd4e7d4@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270312
 SUMMARY:EP plenary session (Strasbourg)
@@ -185,7 +231,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:9d184d5a062870178615@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270416
 SUMMARY:EP plenary session (Strasbourg)
@@ -196,7 +242,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:313ea237780cf7bca3eb@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:ELECTION: Finland – parliamentary
@@ -206,7 +252,7 @@ URL:https://odihr.osce.org/odihr/elections
 END:VEVENT
 BEGIN:VEVENT
 UID:4f28764d4baf1e2d9dd0@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:ELECTION: France – presidential\, 1st round
@@ -216,7 +262,7 @@ URL:https://odihr.osce.org/odihr/elections
 END:VEVENT
 BEGIN:VEVENT
 UID:205f733c8b84ffad2bb9@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270430
 SUMMARY:EP plenary session (Brussels)
@@ -227,7 +273,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:8c2713b36d0ab204c84d@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:ELECTION: France – presidential\, 2nd round
@@ -237,7 +283,7 @@ URL:https://odihr.osce.org/odihr/elections
 END:VEVENT
 BEGIN:VEVENT
 UID:e61ddd7df65970025ebd@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270528
 SUMMARY:EP plenary session (Strasbourg)
@@ -248,7 +294,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:89454bd8adf22c278b9a@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270618
 SUMMARY:EP plenary session (Strasbourg)
@@ -259,7 +305,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:d2968c574227b74b9b6f@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270709
 SUMMARY:EP plenary session (Strasbourg)
@@ -270,7 +316,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:57545b0a7316d2292128@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270917
 SUMMARY:EP plenary session (Strasbourg)
@@ -281,7 +327,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:6e1a615be3e71ac36ef7@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271008
 SUMMARY:EP plenary session (Strasbourg)
@@ -292,7 +338,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ca51731165e3bde3bb75@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271022
 SUMMARY:EP plenary session (Strasbourg)
@@ -303,7 +349,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fd01c9ae1c27502fe6b2@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271112
 SUMMARY:EP plenary session (Brussels)
@@ -314,7 +360,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:8daf84a1312bd7e9ebb1@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20271122
 DTEND;VALUE=DATE:20271126
 SUMMARY:EP plenary session (Strasbourg)
@@ -325,7 +371,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:477de3ba48ab87f439a8@policy-calendar
-DTSTAMP:20261130T052221Z
+DTSTAMP:20261201T062737Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271217
 SUMMARY:EP plenary session (Strasbourg)
