@@ -2,13 +2,13 @@
  "commission_calendar": [],
  "ep_thinktank_events": [
   {
-   "uid": "b2322f36b8dce524f501",
+   "uid": "ec9bf0f0911486c2fa90",
    "source": "ep_thinktank_events",
    "title": "[Water Resilience, Water Initiative] EP event: Workshops - New Knowledge and Innovation Community in the field of water, marine and maritime sectors-EIT Water - 09-12-2026 - Scientific foresight",
-   "start": "2026-11-30",
-   "end": "2026-11-30",
+   "start": "2026-12-01",
+   "end": "2026-12-01",
    "url": "https://www.europarl.europa.eu/thinktank/en/events/details/new-knowledge-and-innovation-community-i/20261110WKS07321",
-   "description": "Europe faces growing water stress, droughts, floods and degradation of aquatic ecosystems, made worse by regional disparities and climate change. Research too often fails to become practical solutions and skilled jobs, because efforts are fragmented across regions and sectors. The launch of EIT Water, the new Knowledge and Innovation Community (KIC) on water, marine and maritime sectors, together with the EU Water Resilience Strategy, offers an opportunity to bring innovation, education and entrepreneurship together and speed up Europe’s transition to water and blue resilience. This STOA event"
+   "description": "Europe faces growing water stress, droughts, floods and degradation of aquatic ecosystems, made worse by regional disparities and climate change. Research, practical solutions and skilled jobs remain challenging, because efforts are fragmented across regions and sectors. The launch of EIT Water, the new Knowledge and Innovation Community (KIC) on water, marine and maritime sectors, together with the EU Water Resilience Strategy, offers an opportunity to bring innovation, education and entrepreneurship together and speed up Europe’s transition to water and blue resilience. This STOA event, requ"
   },
   {
    "uid": "1cbc9854e95579871f8a",
@@ -59,6 +59,33 @@
    "end": "2026-10-25",
    "url": "https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-quality-of-life-food-security-water-and-nature/file-european-water-resilience-strategy",
    "description": "Page shows an entry dated 2026-10-25. Status: Announced."
+  },
+  {
+   "uid": "459b887b28daf90d9495",
+   "source": "legislative_train",
+   "title": "Legislative Train – NEW update: WFD revision",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "url": "https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-quality-of-life-food-security-water-and-nature/file-targeted-revision-of-the-water-framework-directive",
+   "description": "Page shows an entry dated 2026-11-20. Status: Announced."
+  },
+  {
+   "uid": "d77d8398c9fe1fa7de0c",
+   "source": "legislative_train",
+   "title": "Legislative Train – NEW update: Omnibus VIII",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "url": "https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-quality-of-life-food-security-water-and-nature/file-omnibus-viii-environment-speeding-up-environmental-assessments",
+   "description": "Page shows an entry dated 2026-11-24. Status: Tabled."
+  },
+  {
+   "uid": "a959710d6d04e785fde0",
+   "source": "legislative_train",
+   "title": "Legislative Train – NEW update: Water Resilience Strategy",
+   "start": "2026-12-02",
+   "end": "2026-12-02",
+   "url": "https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-quality-of-life-food-security-water-and-nature/file-european-water-resilience-strategy",
+   "description": "Page shows an entry dated 2026-11-20. Status: Announced."
   }
  ]
 }
