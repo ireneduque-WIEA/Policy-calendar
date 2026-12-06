@@ -1,25 +1,6 @@
 {
  "commission_calendar": [],
- "ep_thinktank_events": [
-  {
-   "uid": "bd706f0cb9614e68ea58",
-   "source": "ep_thinktank_events",
-   "title": "[Water Resilience, Water Initiative] EP event: Workshops - New Knowledge and Innovation Community in the field of water, marine and maritime sectors-EIT Water - 09-12-2026 - Scientific foresight",
-   "start": "2026-12-04",
-   "end": "2026-12-04",
-   "url": "https://www.europarl.europa.eu/thinktank/en/events/details/new-knowledge-and-innovation-community-i/20261110WKS07321",
-   "description": "Europe faces growing water stress, droughts, floods and degradation of aquatic ecosystems, made worse by regional disparities and climate change. Research, practical solutions and skilled jobs remain challenging, because efforts are fragmented across regions and sectors. The launch of EIT Water, the new Knowledge and Innovation Community (KIC) on water, marine and maritime sectors, together with the EU Water Resilience Strategy, offers an opportunity to bring innovation, education and entrepreneurship together and speed up Europe’s transition to water and blue resilience. This STOA event, requ"
-  },
-  {
-   "uid": "40ff031e602112f686e1",
-   "source": "ep_thinktank_events",
-   "title": "[related] EP event: Other events - FISC Mission to Denmark - 26-10-2026 - Tax Matters",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "url": "https://www.europarl.europa.eu/thinktank/en/events/details/fisc-mission-to-denmark/20261014MIS04297",
-   "description": "From 26 to 27 October 2026, a delegation of FISC Members will travel to Copenhagen to discuss current developments in Danish, European and international tax policy, in the area of tax incentives, tax avoidance and tax simplification. The delegation, led by FISC Chair Mr Pasquale Tridico, will meet with senior political and institutional counterparts in Denmark. It will engage with Members of the Fiscal Affairs Committee and the European Affairs Committee of the Danish Parliament (Folketinget) and representatives of the Danish Tax Agency to discuss the digitalisation of the Danish tax system, p"
-  }
- ],
+ "ep_thinktank_events": [],
  "envi_agendas": [
   {
    "uid": "0dfefc1475ad632f8a56",
