@@ -1,17 +1,7 @@
 {
  "commission_calendar": [],
  "ep_thinktank_events": [],
- "envi_agendas": [
-  {
-   "uid": "0dfefc1475ad632f8a56",
-   "source": "envi_agendas",
-   "title": "[related] ENVI committee",
-   "start": "2026-12-01",
-   "end": "2026-12-01",
-   "url": "https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/202612/ENVI",
-   "description": "On the agenda:\n- Amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden\n- Draft report / Draft recommendation - PE787.998 - Proposal for a Directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and redu\n- Amendment - PE791.123 - Proposal for a Directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative bu\n- Amendment - PE790.834 - Proposal for a Directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative bu\n- Miscellaneous - ENVI_omnibus_Directive_VL_final - Voting list on the draft report on Amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden\n- Miscellaneous - CA_23_alternative_proposal_2025-0394-COD_Directive - Compromise amendment 23a - Amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative b\n- Miscellaneous - CAs_proposal_2025-0394-COD_Directive - Compromise amendments 8-24 - Amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrative burden\n- Adopted opinion - PE787.938 - Proposal for a Directive of the European Parliament and of the Council amending Directives 2008/98/EC, 2010/75/EU, (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the Council as regards simplification of some requirements and reduction of administrat"
-  }
- ],
+ "envi_agendas": [],
  "have_your_say": [],
  "legislative_train": [
   {
