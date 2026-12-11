@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:40ff031e602112f686e1@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20261027
 DTEND;VALUE=DATE:20261028
 SUMMARY:[related] EP event: Other events - FISC Mission to Denmark - 26-10-
@@ -30,7 +30,7 @@ URL:https://www.europarl.europa.eu/thinktank/en/events/details/fisc-mission
 END:VEVENT
 BEGIN:VEVENT
 UID:32b90e8011840d215606@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:Legislative Train – Last update: Omnibus VIII
@@ -45,7 +45,7 @@ URL:https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-q
 END:VEVENT
 BEGIN:VEVENT
 UID:ff6e679397e02d48f4d8@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261127
 SUMMARY:[Omnibus VIII] EP plenary session (Strasbourg)
@@ -57,7 +57,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:19bcedd9e181d105e373@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20261129
 DTEND;VALUE=DATE:20261130
 SUMMARY:ELECTION: Spain – snap general election
@@ -68,8 +68,52 @@ TRANSP:TRANSPARENT
 URL:https://odihr.osce.org/odihr/elections
 END:VEVENT
 BEGIN:VEVENT
+UID:0dfefc1475ad632f8a56@policy-calendar
+DTSTAMP:20261211T055037Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+SUMMARY:[related] ENVI committee
+DESCRIPTION:On the agenda:\n- Amending Directives 2008/98/EC\, 2010/75/EU\,
+  (EU) 2015/2193 and (EU) 2024/1785 of the European Parliament and of the C
+ ouncil as regards simplification of some requirements and reduction of adm
+ inistrative burden\n- Draft report / Draft recommendation - PE787.998 - Pr
+ oposal for a Directive of the European Parliament and of the Council amend
+ ing Directives 2008/98/EC\, 2010/75/EU\, (EU) 2015/2193 and (EU) 2024/1785
+  of the European Parliament and of the Council as regards simplification o
+ f some requirements and redu\n- Amendment - PE791.123 - Proposal for a Dir
+ ective of the European Parliament and of the Council amending Directives 2
+ 008/98/EC\, 2010/75/EU\, (EU) 2015/2193 and (EU) 2024/1785 of the European
+  Parliament and of the Council as regards simplification of some requireme
+ nts and reduction of administrative bu\n- Amendment - PE790.834 - Proposal
+  for a Directive of the European Parliament and of the Council amending Di
+ rectives 2008/98/EC\, 2010/75/EU\, (EU) 2015/2193 and (EU) 2024/1785 of th
+ e European Parliament and of the Council as regards simplification of some
+  requirements and reduction of administrative bu\n- Miscellaneous - ENVI_o
+ mnibus_Directive_VL_final - Voting list on the draft report on Amending Di
+ rectives 2008/98/EC\, 2010/75/EU\, (EU) 2015/2193 and (EU) 2024/1785 of th
+ e European Parliament and of the Council as regards simplification of some
+  requirements and reduction of administrative burden\n- Miscellaneous - CA
+ _23_alternative_proposal_2025-0394-COD_Directive - Compromise amendment 23
+ a - Amending Directives 2008/98/EC\, 2010/75/EU\, (EU) 2015/2193 and (EU) 
+ 2024/1785 of the European Parliament and of the Council as regards simplif
+ ication of some requirements and reduction of administrative b\n- Miscella
+ neous - CAs_proposal_2025-0394-COD_Directive - Compromise amendments 8-24 
+ - Amending Directives 2008/98/EC\, 2010/75/EU\, (EU) 2015/2193 and (EU) 20
+ 24/1785 of the European Parliament and of the Council as regards simplific
+ ation of some requirements and reduction of administrative burden\n- Adopt
+ ed opinion - PE787.938 - Proposal for a Directive of the European Parliame
+ nt and of the Council amending Directives 2008/98/EC\, 2010/75/EU\, (EU) 2
+ 015/2193 and (EU) 2024/1785 of the European Parliament and of the Council 
+ as regards simplification of some requirements and reduction of administra
+ t\n\nhttps://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/2026
+ 12/ENVI
+TRANSP:TRANSPARENT
+URL:https://emeeting.europarl.europa.eu/emeeting/committee/en/agenda/202612
+ /ENVI
+END:VEVENT
+BEGIN:VEVENT
 UID:d77d8398c9fe1fa7de0c@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Legislative Train – NEW update: Omnibus VIII
@@ -84,7 +128,7 @@ URL:https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-q
 END:VEVENT
 BEGIN:VEVENT
 UID:459b887b28daf90d9495@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Legislative Train – NEW update: WFD revision
@@ -99,7 +143,7 @@ URL:https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-q
 END:VEVENT
 BEGIN:VEVENT
 UID:a959710d6d04e785fde0@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261203
 SUMMARY:Legislative Train – NEW update: Water Resilience Strategy
@@ -113,10 +157,10 @@ URL:https://www.europarl.europa.eu/legislative-train/theme-sustaining-our-q
  ce-strategy
 END:VEVENT
 BEGIN:VEVENT
-UID:510090622ad16d4dd322@policy-calendar
-DTSTAMP:20261210T055245Z
-DTSTART;VALUE=DATE:20261209
-DTEND;VALUE=DATE:20261210
+UID:1411651e797c047d986f@policy-calendar
+DTSTAMP:20261211T055037Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
 SUMMARY:[Water Resilience\, Water Initiative] EP event: Workshops - New Kno
  wledge and Innovation Community in the field of water\, marine and maritim
  e sectors-EIT Water - 09-12-2026 - Scientific foresight
@@ -137,7 +181,7 @@ URL:https://www.europarl.europa.eu/thinktank/en/events/details/new-knowledg
 END:VEVENT
 BEGIN:VEVENT
 UID:071de4fc36df2d3ee335@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20261211
 DTEND;VALUE=DATE:20261212
 SUMMARY:Environment Council
@@ -148,7 +192,7 @@ URL:https://www.consilium.europa.eu/en/meetings/env/2026/12/11/
 END:VEVENT
 BEGIN:VEVENT
 UID:2bcd0fe65655d4128c8d@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20261214
 DTEND;VALUE=DATE:20261218
 SUMMARY:EP plenary session (Strasbourg)
@@ -159,7 +203,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:0aac62d60b230a4b7708@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270118
 DTEND;VALUE=DATE:20270122
 SUMMARY:EP plenary session (Strasbourg)
@@ -170,7 +214,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:86221eff7856b35bf904@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270215
 DTEND;VALUE=DATE:20270219
 SUMMARY:EP plenary session (Strasbourg)
@@ -181,7 +225,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:1ca263fb9d47e72316cc@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:ELECTION: Estonia – parliamentary (Riigikogu)
@@ -191,7 +235,7 @@ URL:https://odihr.osce.org/odihr/elections
 END:VEVENT
 BEGIN:VEVENT
 UID:fdcc072c72e10cd4e7d4@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270312
 SUMMARY:EP plenary session (Strasbourg)
@@ -202,7 +246,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:9d184d5a062870178615@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270412
 DTEND;VALUE=DATE:20270416
 SUMMARY:EP plenary session (Strasbourg)
@@ -213,7 +257,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:313ea237780cf7bca3eb@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:ELECTION: Finland – parliamentary
@@ -223,7 +267,7 @@ URL:https://odihr.osce.org/odihr/elections
 END:VEVENT
 BEGIN:VEVENT
 UID:4f28764d4baf1e2d9dd0@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:ELECTION: France – presidential\, 1st round
@@ -233,7 +277,7 @@ URL:https://odihr.osce.org/odihr/elections
 END:VEVENT
 BEGIN:VEVENT
 UID:205f733c8b84ffad2bb9@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270430
 SUMMARY:EP plenary session (Brussels)
@@ -244,7 +288,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:8c2713b36d0ab204c84d@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270502
 DTEND;VALUE=DATE:20270503
 SUMMARY:ELECTION: France – presidential\, 2nd round
@@ -254,7 +298,7 @@ URL:https://odihr.osce.org/odihr/elections
 END:VEVENT
 BEGIN:VEVENT
 UID:e61ddd7df65970025ebd@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270528
 SUMMARY:EP plenary session (Strasbourg)
@@ -265,7 +309,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:89454bd8adf22c278b9a@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270618
 SUMMARY:EP plenary session (Strasbourg)
@@ -276,7 +320,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:d2968c574227b74b9b6f@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270705
 DTEND;VALUE=DATE:20270709
 SUMMARY:EP plenary session (Strasbourg)
@@ -287,7 +331,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:57545b0a7316d2292128@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20270913
 DTEND;VALUE=DATE:20270917
 SUMMARY:EP plenary session (Strasbourg)
@@ -298,7 +342,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:6e1a615be3e71ac36ef7@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20271004
 DTEND;VALUE=DATE:20271008
 SUMMARY:EP plenary session (Strasbourg)
@@ -309,7 +353,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:ca51731165e3bde3bb75@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20271018
 DTEND;VALUE=DATE:20271022
 SUMMARY:EP plenary session (Strasbourg)
@@ -320,7 +364,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:fd01c9ae1c27502fe6b2@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20271110
 DTEND;VALUE=DATE:20271112
 SUMMARY:EP plenary session (Brussels)
@@ -331,7 +375,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:8daf84a1312bd7e9ebb1@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20271122
 DTEND;VALUE=DATE:20271126
 SUMMARY:EP plenary session (Strasbourg)
@@ -342,7 +386,7 @@ URL:https://www.europarl.europa.eu/plenary/en/home.html
 END:VEVENT
 BEGIN:VEVENT
 UID:477de3ba48ab87f439a8@policy-calendar
-DTSTAMP:20261210T055245Z
+DTSTAMP:20261211T055037Z
 DTSTART;VALUE=DATE:20271213
 DTEND;VALUE=DATE:20271217
 SUMMARY:EP plenary session (Strasbourg)
