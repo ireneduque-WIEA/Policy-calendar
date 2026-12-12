@@ -1,5 +1,15 @@
 {
- "commission_calendar": [],
+ "commission_calendar": [
+  {
+   "uid": "4e56eebdb10796a6ad87",
+   "source": "commission_calendar",
+   "title": "[related] EC: 2026-12-17 - Commissioner Kadis presents the Commission Work Programme 2027 and the Annual Overview Report on Simplification, Implementation and Enforcement at the House Committee on Foreign and European Affairs",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "url": "https://commission.europa.eu/calendar/commissioner-kadis-presents-commission-work-programme-2027-and-annual-overview-report-simplification_en",
+   "description": "Nicosia , Cyprus"
+  }
+ ],
  "ep_thinktank_events": [
   {
    "uid": "1411651e797c047d986f",
@@ -9,15 +19,6 @@
    "end": "2026-12-10",
    "url": "https://www.europarl.europa.eu/thinktank/en/events/details/new-knowledge-and-innovation-community-i/20261110WKS07321",
    "description": "Europe faces growing water stress, droughts, floods and degradation of aquatic ecosystems, made worse by regional disparities and climate change. Research, practical solutions and skilled jobs remain challenging, because efforts are fragmented across regions and sectors. The launch of EIT Water, the new Knowledge and Innovation Community (KIC) on water, marine and maritime sectors, together with the EU Water Resilience Strategy, offers an opportunity to bring innovation, education and entrepreneurship together and speed up Europe’s transition to water and blue resilience. This STOA event, requ"
-  },
-  {
-   "uid": "40ff031e602112f686e1",
-   "source": "ep_thinktank_events",
-   "title": "[related] EP event: Other events - FISC Mission to Denmark - 26-10-2026 - Tax Matters",
-   "start": "2026-10-27",
-   "end": "2026-10-27",
-   "url": "https://www.europarl.europa.eu/thinktank/en/events/details/fisc-mission-to-denmark/20261014MIS04297",
-   "description": "From 26 to 27 October 2026, a delegation of FISC Members will travel to Copenhagen to discuss current developments in Danish, European and international tax policy, in the area of tax incentives, tax avoidance and tax simplification. The delegation, led by FISC Chair Mr Pasquale Tridico, will meet with senior political and institutional counterparts in Denmark. It will engage with Members of the Fiscal Affairs Committee and the European Affairs Committee of the Danish Parliament (Folketinget) and representatives of the Danish Tax Agency to discuss the digitalisation of the Danish tax system, p"
   }
  ],
  "envi_agendas": [
