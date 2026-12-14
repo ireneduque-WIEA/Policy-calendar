@@ -1,15 +1,5 @@
 {
- "commission_calendar": [
-  {
-   "uid": "4e56eebdb10796a6ad87",
-   "source": "commission_calendar",
-   "title": "[related] EC: 2026-12-17 - Commissioner Kadis presents the Commission Work Programme 2027 and the Annual Overview Report on Simplification, Implementation and Enforcement at the House Committee on Foreign and European Affairs",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "url": "https://commission.europa.eu/calendar/commissioner-kadis-presents-commission-work-programme-2027-and-annual-overview-report-simplification_en",
-   "description": "Nicosia , Cyprus"
-  }
- ],
+ "commission_calendar": [],
  "ep_thinktank_events": [],
  "envi_agendas": [
   {
